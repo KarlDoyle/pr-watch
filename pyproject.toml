@@ -17,7 +17,7 @@ github-app = ["cryptography>=42"]
 # cryptography is here too (not just the extra) so `uv sync --dev` can run
 # the full test suite, including github_app/auth.py's JWT tests, without a
 # second install step.
-dev = ["ruff>=0.11", "pytest>=7.4", "cryptography>=42"]
+dev = ["ruff>=0.17.6", "pytest>=7.4", "cryptography>=42"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
